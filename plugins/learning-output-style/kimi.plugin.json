@@ -1,0 +1,19 @@
+{
+  "name": "learning-output-style",
+  "version": "1.0.0",
+  "description": "Interactive learning mode that requests meaningful code contributions at decision points, combined with educational insights",
+  "author": {
+    "name": "nhyxb"
+  },
+  "homepage": "https://github.com/nhyxb/kimi-code-plugins/tree/main/plugins/learning-output-style",
+  "license": "Apache-2.0",
+  "keywords": ["learning", "output-style", "education", "explanatory"],
+  "systemPromptPath": "./LEARNING.md",
+  "interface": {
+    "displayName": "Learning Output Style",
+    "shortDescription": "交互式学习模式：在关键决策点让你自己写 5–10 行代码，并在写代码前后给出 ★ Insight 教学说明",
+    "longDescription": "移植自 Anthropic 官方 learning-output-style 插件。启用后，模型会根据取舍在关键决策点留出 5–10 行有意义的代码让你完成，并在写代码前后提供针对当前代码库的 ★ Insight 教学说明。插件仅注入提示词指令，不运行任何本地代码，属于 sandbox 信任级别。",
+    "developerName": "nhyxb",
+    "websiteURL": "https://github.com/nhyxb/kimi-code-plugins/tree/main/plugins/learning-output-style"
+  }
+}

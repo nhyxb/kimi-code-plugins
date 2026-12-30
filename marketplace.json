@@ -1,0 +1,27 @@
+{
+  "version": "2",
+  "plugins": [
+    {
+      "id": "learning-output-style",
+      "displayName": "Learning Output Style",
+      "version": "1.0.0",
+      "description": "Interactive learning mode that requests meaningful code contributions at decision points, combined with educational insights",
+      "shortDescription": "交互式学习模式：在关键决策点让你自己写 5–10 行代码，并在写代码前后给出 ★ Insight 教学说明",
+      "longDescription": "移植自 Anthropic 官方 learning-output-style 插件。启用后，模型会根据取舍在关键决策点留出 5–10 行有意义的代码让你完成，并在写代码前后提供针对当前代码库的 ★ Insight 教学说明。",
+      "homepage": "https://github.com/nhyxb/kimi-code-plugins/tree/main/plugins/learning-output-style",
+      "source": "https://github.com/nhyxb/kimi-code-plugins/tree/main/plugins/learning-output-style",
+      "locale": {
+        "zh-CN": {
+          "displayName": "Learning Output Style",
+          "shortDescription": "交互式学习模式：在关键决策点让你自己写 5–10 行代码，并在写代码前后给出 ★ Insight 教学说明",
+          "longDescription": "移植自 Anthropic 官方 learning-output-style 插件。启用后，模型会根据取舍在关键决策点留出 5–10 行有意义的代码让你完成，并在写代码前后提供针对当前代码库的 ★ Insight 教学说明。"
+        },
+        "en-US": {
+          "displayName": "Learning Output Style",
+          "shortDescription": "Interactive learning mode that requests meaningful code contributions at decision points",
+          "longDescription": "Adapted from Anthropic's official learning-output-style plugin. The model leaves 5-10 lines of meaningful code for you to write at decision points with real trade-offs, and provides educational ★ Insight notes before and after writing code."
+        }
+      }
+    }
+  ]
+}
